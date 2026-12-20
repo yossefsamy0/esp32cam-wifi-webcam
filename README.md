@@ -19,3 +19,6 @@ Use an AI Thinker ESP32-CAM as a PC webcam over Wi-Fi, for example in Zoom or Go
 
 ## Status
 Prototype sketch; end-to-end testing in Zoom is in progress.
+
+## 3D Simulation
+An interactive 3D simulation of this prototype is in [`simulation/index.html`](simulation/index.html). Download the repository and open that file in any browser — no internet or installation needed. Drag to rotate the 3D view. It simulates the project logic only and is not connected to real hardware.
